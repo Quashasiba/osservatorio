@@ -1,7 +1,7 @@
 {
   "source": "AGCOM - Osservatorio sulle Comunicazioni",
   "note": "Quote di mercato (%) sulle SIM Human (escluse M2M/IoT) dei 4 principali operatori, dal file open data (blocco 'Solo linee human') di ciascun Osservatorio sulle comunicazioni AGCOM, arrotondate al decimale; verificate il 2026-10-28. AGCOM pubblica la quota human dal 2017-Q1: prima non è disponibile. Vodafone+Fastweb: AGCOM pubblica Fastweb separatamente solo dal 2023-Q4 (fusione nel 2025), quindi la somma c'è da quel trimestre; prima è riportata la sola quota Vodafone nel campo 'Vodafone'. Iliad è assente fino al 2018-Q2 (lancio a giugno 2018, escluso da AGCOM nella rilevazione di quel trimestre). Nessun valore è stimato o interpolato.",
-  "updated_at": "2026-10-28",
+  "updated_at": "2026-12-02",
   "operators": [
     "TIM",
     "Vodafone+Fastweb",
@@ -258,6 +258,13 @@
     {
       "period": "2026-Q1",
       "TIM": 22.3,
+      "Vodafone+Fastweb": 25.2,
+      "WindTre": 23.6,
+      "Iliad": 16.1
+    },
+    {
+      "period": "2026-Q2",
+      "TIM": 22.2,
       "Vodafone+Fastweb": 25.2,
       "WindTre": 23.6,
       "Iliad": 16.1

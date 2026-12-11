@@ -270,8 +270,8 @@
       "solare": 2.71,
       "idro": 1.5,
       "eolico": 1.86,
-      "altre_rinnovabili": 0.51,
-      "altre_fossili": 1.59
+      "altre_rinnovabili": 0.5,
+      "altre_fossili": 1.62
     },
     {
       "period": "2026-11",

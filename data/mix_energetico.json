@@ -275,12 +275,12 @@
     },
     {
       "period": "2026-11",
-      "gas": 11.89,
-      "solare": 1.49,
+      "gas": 11.88,
+      "solare": 1.48,
       "idro": 1.47,
-      "eolico": 2.95,
+      "eolico": 2.94,
       "altre_rinnovabili": 0.55,
-      "altre_fossili": 1.34
+      "altre_fossili": 1.36
     }
   ]
 }
